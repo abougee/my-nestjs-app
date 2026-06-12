@@ -24,13 +24,13 @@ export class UserService {
     {
       userId: 1,
       username: 'johndoe',
-      password: '$2b$10$YourHashedPasswordHere', // "password123"
+      password: '2bYourHashedPasswordHere', // "password123"
       name: 'John Doe',
     },
     {
       userId: 2,
       username: 'janesmith',
-      password: '$2b$10$YourHashedPasswordHere', // "password456"
+      password: '2bYourHashedPasswordHere', // "password456"
       name: 'Jane Smith',
     }
   ];
