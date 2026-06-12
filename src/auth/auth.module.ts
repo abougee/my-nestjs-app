@@ -23,6 +23,6 @@ const JwtSecret = 'thekeyoflife'; // TODO: Move to environment variables
   ],
   controllers: [],
   providers: [AuthService, JwtStrategy, JwtAuthGuard],
-  exports: [AuthService, JwtAuthGuard],
+  exports: [AuthService, JwtStrategy, JwtAuthGuard],
 })
 export class AuthModule {}
