@@ -20,7 +20,9 @@ export class AuthService {
     return null;
   }
 
-  async login(returninguser: UserSessionDTO): Promise<UserResponseDTO> {
+  async login(user: User): Promise<UserResponseDTO> {
+    
+    const returninguser = {...user, password: undefined} as UserSessionDTO;
     return {
       access_token: this.jwtStrategy.jwtsign(returninguser),
       usersession: returninguser,
