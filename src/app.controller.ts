@@ -12,14 +12,14 @@ import { BillsService } from './bills/bills.service';
 import { JwtAuthGuard } from './auth/jwt-auth.guard';
 import type {UserRequestDTO, UserSessionDTO } from './users/user.service';
 
-@Controller()
+@Controller('MyNestJsApp')
 export class AppController {
   constructor(
     private authService: AuthService,
     private billsService: BillsService,
   ) { }
 
-  @Post('auth/login')
+  @Post('login')
   async login(@Body() body: UserRequestDTO) {
     const user = await this.authService.validateUser(body);
     if (!user) {
